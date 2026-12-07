@@ -14,10 +14,10 @@ economy with one risky mid-process decision, plus a natural reason to keep
 playing after the hackathon (new ingredient seasons, community recipes).
 
 - **Realm:** `gno.land/r/g10an7606vfz45mwy8yvp2qtzahkzyxvlqsp2hpu/cellar_cask`
-- **Live deployment (gnoweb):** https://latest.testnets.gno.land/r/g10an7606vfz45mwy8yvp2qtzahkzyxvlqsp2hpu/cellar_cask
-  — deployment pending testnet funds (faucet step, see below).
-- **Demo video:** pending deployment (recorded from real testnet
-  transactions once the realm is live).
+- **Live deployment (gnoweb):** https://onyx.testnets.gno.land/r/g10an7606vfz45mwy8yvp2qtzahkzyxvlqsp2hpu/cellar_cask
+  — deployed 7 Dec 2026, tx `Chu0RR5lOJMAFPlKTs9EBCpm4so2cgQrLugj6w4hpd8=`, block 1671251.
+- **Demo video:** https://youtu.be/fzf81cuumuI (2:09, Public — rendered from
+  the realm's real live state and 13 real testnet transactions).
 - **Tests:** 17/17 passing (`gno test`), `gno lint` clean (0 issues),
   verified with Gno v1.8.1 (Go 1.25.9).
 
