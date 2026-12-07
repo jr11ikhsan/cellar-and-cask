@@ -40,6 +40,8 @@ hashes.
 - **How did you hear about this hackathon:** Official Gnome Tavern hackathon page
 - **Country:** Indonesia
 - **Contact email:** ichanjr4@gmail.com
+- **Backup contact (Discord):** KeceParah
+- **Telegram (primary contact, REQUIRED by the form):** — ASK THE USER, do not guess. No Telegram username is on file (GitHub profile has none; DoraHacks profile leaves socials empty).
 - **Willing to complete KYC if selected as a winner:** Yes
 
 ## Rules for this submission
