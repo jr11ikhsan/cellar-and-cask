@@ -41,7 +41,7 @@ hashes.
 - **Country:** Indonesia
 - **Contact email:** ichanjr4@gmail.com
 - **Backup contact (Discord):** KeceParah
-- **Telegram (primary contact, REQUIRED by the form):** — ASK THE USER, do not guess. No Telegram username is on file (GitHub profile has none; DoraHacks profile leaves socials empty).
+- **Telegram (primary contact, REQUIRED by the form):** jr11ikhsan (confirmed from the user's own Telegram screenshot 2026-12-07 15:09 WIB; display name Arrasya Jr)
 - **Willing to complete KYC if selected as a winner:** Yes
 
 ## Rules for this submission
